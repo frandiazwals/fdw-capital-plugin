@@ -1,0 +1,15 @@
+{
+  "name": "fdw-capital",
+  "description": "Plugins de FDW Capital para asesores financieros.",
+  "owner": {
+    "name": "FDW Capital",
+    "url": "https://fdwcapital.com"
+  },
+  "plugins": [
+    {
+      "name": "fdw-capital-asesores",
+      "source": "./fdw-capital-asesores",
+      "description": "Flujos de trabajo de FDW Capital para asesores financieros: revisión de carteras contra las carteras modelo, preparación de reuniones, mensajes a clientes, alertas sobre las tenencias y el Weekly Research. Requiere una suscripción vigente a la Terminal de FDW Capital con el conector de Claude."
+    }
+  ]
+}

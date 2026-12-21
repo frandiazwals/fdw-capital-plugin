@@ -1,0 +1,10 @@
+{
+  "name": "fdw-capital-asesores",
+  "displayName": "FDW Capital para Asesores",
+  "version": "0.1.1",
+  "description": "Flujos de trabajo de FDW Capital para asesores financieros: revisión de carteras contra las carteras modelo, preparación de reuniones, mensajes a clientes, alertas sobre las tenencias y el Weekly Research. Requiere una suscripción vigente a la Terminal de FDW Capital con el conector de Claude.",
+  "author": { "name": "FDW Capital", "url": "https://fdwcapital.com" },
+  "homepage": "https://terminal.fdwcapital.com",
+  "license": "LicenseRef-Propietaria",
+  "keywords": ["asesores", "carteras modelo", "research", "FDW Capital"]
+}
