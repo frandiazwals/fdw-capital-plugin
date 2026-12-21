@@ -18,8 +18,10 @@ cliente.
 
 ## Pasos
 
-1. **El cliente.** Llamá a `ficha_cliente` con el nombre que dio el asesor.
-   - Si aparece más de un cliente con ese nombre, preguntá cuál.
+1. **El cliente.**
+   - Con el nombre que dio el asesor, primero llamá a `listar_clientes` con `buscar` = ese nombre. Si coincide más de un cliente (por
+     ejemplo, "Juan Pérez" y "Juan Pérez Lanús"), preguntá cuál antes de seguir, aunque uno coincida exacto.
+   - Después llamá a `ficha_cliente` con el cliente elegido.
    - Tomá de ahí:
      - el perfil;
      - las notas;
@@ -62,3 +64,4 @@ Al final, la fuente y la fecha de los datos, y:
 - Inventar notas, conversaciones anteriores, tenencias o precios.
 - Calcular desvíos por tu cuenta o escribir umbrales y reglas de FDW Capital que las herramientas no mostraron.
 - Escribir los temas para conversar como recomendaciones personalizadas o promesas de rendimiento.
+- Usar el guion largo, ni siquiera como celda vacía de una tabla: en ese caso escribí "no está".

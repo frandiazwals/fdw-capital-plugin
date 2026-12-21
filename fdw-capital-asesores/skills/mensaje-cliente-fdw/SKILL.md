@@ -58,3 +58,4 @@ Si mencionás un rendimiento pasado, agregá que no garantiza rendimientos futur
 - Poner cifras, precios o tenencias que no vengan del asesor o de las herramientas.
 - Escribir reglas, umbrales o criterios internos de FDW Capital.
 - Incluir datos de otro cliente.
+- Usar el guion largo, ni siquiera como celda vacía de una tabla: en ese caso escribí "no está".

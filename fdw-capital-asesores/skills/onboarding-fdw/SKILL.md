@@ -28,7 +28,8 @@ Las herramientas son del conector **FDW Terminal**.
 
    Si a su plan le falta una herramienta que usa un flujo, marcalo y decí qué plan la incluye, con las palabras de
    `mi_plan`.
-3. **Un caso de punta a punta, con datos de ejemplo.**
+3. **Un caso de punta a punta, con datos de ejemplo.** Si el asesor pide el ejemplo con un cliente suyo y no dice cuál,
+   preguntale con cuál. No elijas vos un cliente.
    - Llamá a `carteras_modelo` sin argumentos y elegí una cartera con composición publicada que pueda ver. Preferí la
      Moderada de mediano plazo si está.
    - Llamá a `comparar_cartera` con ese perfil y plazo y esta cartera de ejemplo, que no es de ningún cliente:
@@ -52,3 +53,4 @@ Al final: "Información para el asesor. No constituye recomendación de inversi�
 - Prometer funciones que `mi_plan` no muestra.
 - Escribir precios de los planes: si pregunta, que los consulte en la terminal, función PLAN.
 - Escribir umbrales, reglas o criterios internos de FDW Capital.
+- Usar el guion largo, ni siquiera como celda vacía de una tabla: en ese caso escribí "no está".

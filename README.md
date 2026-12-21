@@ -7,7 +7,10 @@ Marketplace del plugin **FDW Capital para Asesores**. Necesitás una suscripció
 ## Instalación
 
 - **claude.ai y Claude de escritorio:** Personalizar, Plugins, Agregar, Agregar marketplace, y pegá
-  `https://github.com/frandiazwals/fdw-capital-plugin`.
-- **Claude Code:** `/plugin install fdw-capital-asesores@fdw-capital`, después de `/plugin marketplace add frandiazwals/fdw-capital-plugin`.
+  `https://github.com/frandiazwals/fdw-capital-plugin`. Después agregá el plugin FDW Capital para Asesores.
+- **Claude Code:** `/plugin marketplace add frandiazwals/fdw-capital-plugin` y después
+  `/plugin install fdw-capital-asesores@fdw-capital`.
+
+Las versiones nuevas llegan solas. Qué cambió en cada una: [CHANGELOG](./fdw-capital-asesores/CHANGELOG.md).
 
 Todos los derechos reservados. Ver [LICENSE](./fdw-capital-asesores/LICENSE).

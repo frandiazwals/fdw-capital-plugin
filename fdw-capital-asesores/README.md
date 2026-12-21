@@ -11,7 +11,9 @@ conector agregado en tu cuenta de Claude:
 1. En la terminal, función CLAUDE, generá tu clave personal.
 2. En Claude, en Ajustes, Conectores, agregá un conector personalizado llamado FDW Terminal con la URL
    `https://terminal.fdwcapital.com/mcp` y tu clave.
-3. Después agregá este plugin.
+3. En Claude, en Personalizar, Plugins, Agregar, Agregar marketplace, pegá
+   `https://github.com/frandiazwals/fdw-capital-plugin` y agregá FDW Capital para Asesores.
+4. Probá en un chat nuevo: "¿Cómo empiezo con FDW?".
 
 **Claude Team o Enterprise:** el conector lo agrega el administrador y la clave queda compartida por toda la
 organización. Quien lo use ve los datos de la cuenta dueña de la clave, clientes incluidos. Para uso personal,

@@ -59,3 +59,4 @@ En los dos, los seis pasos van **en este orden y con estos nombres**:
 - Cambiar la visión de FDW Capital ni suavizarla o exagerarla.
 - Presentarlo como una recomendación personalizada o prometer rendimientos.
 - Escribir umbrales o reglas internas que el informe no publica.
+- Usar el guion largo, ni siquiera como celda vacía de una tabla: en ese caso escribí "no está".

@@ -1,6 +1,6 @@
 ---
 name: alertas-mi-cartera
-description: Cruza las alertas recientes de FDW Capital con las tenencias del asesor y le dice qué clientes están afectados y por qué. Usala cuando el asesor pregunte qué alertas lo afectan, si algo de lo que pasó en el mercado toca a sus clientes, o a quién tiene que llamar hoy.
+description: Cruza las alertas recientes de FDW Capital con las tenencias del asesor y le dice qué clientes están afectados y por qué. Usala cuando el asesor pregunte qué alertas lo afectan, si algo de lo que pasó en el mercado toca a sus clientes, a quién tiene que llamar hoy, o si tiene que vender, comprar o hacer algo por una alerta.
 ---
 
 # Alertas de FDW Capital sobre las carteras del asesor
@@ -50,3 +50,4 @@ Al final, la fuente y la fecha de los datos, y:
 - Presentar una alerta como una orden de compra o de venta.
 - Escribir umbrales o reglas de FDW Capital que la alerta no dice.
 - Mezclar datos de un cliente con otro.
+- Usar el guion largo, ni siquiera como celda vacía de una tabla: en ese caso escribí "no está".
